@@ -10,6 +10,10 @@
     "package": "companion-module-build"
   },
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stoatworks-labs/companion-module-eventmaster-ops.git"
+  },
   "engines": {
     "node": "^22.20"
   },

@@ -7,8 +7,8 @@
   "description": "Operator keys for a Barco Event Master (E2, S3, EX): put a source straight on a layer, apply a user key, recall presets, and cut or transition one screen at a time, with preview and program tally on every key. Not affiliated with Barco.",
   "version": "0.1.0",
   "license": "MIT",
-  "repository": "",
-  "bugs": "",
+  "repository": "git+https://github.com/stoatworks-labs/companion-module-eventmaster-ops.git",
+  "bugs": "https://github.com/stoatworks-labs/companion-module-eventmaster-ops/issues",
   "maintainers": [
     {
       "name": "Allan Sargeant",
