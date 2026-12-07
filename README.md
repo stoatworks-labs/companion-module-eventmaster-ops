@@ -34,8 +34,12 @@ cues, stills, MVR and frame settings.
 
 ## Using it
 
-What each key, action, feedback and variable does is in [companion/HELP.md](companion/HELP.md),
-which Companion also shows as the connection's help.
+The [user guide](docs/USER-GUIDE.md) ([PDF](docs/USER-GUIDE.pdf)) covers setting up, the
+ready-made keys, what the colours mean and what to check in rehearsal. It is also on the
+[project page](https://stoatworks-labs.com/software/companion-eventmaster-ops/guide/).
+
+Every action, feedback and variable is in [companion/HELP.md](companion/HELP.md), which
+Companion also shows as the connection's help.
 
 ## Develop
 
