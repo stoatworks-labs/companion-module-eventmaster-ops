@@ -4,10 +4,28 @@ A Bitfocus Companion module for Barco Event Master frames (E2, S3, EX), built ar
 show is cut: put a source straight on a layer, apply a user key, recall a preset, and cut or
 transition one screen at a time, with preview and program tally on every key.
 
-**Status: 0.1.0, not yet run against a real frame.** See [docs/NOTES.md](docs/NOTES.md) for
-exactly what has been checked and what to check first.
+**Status: 0.1.0, not yet run against a real frame.** It was written and tested against a
+stand-in frame built from a real E2's replies. Try every key in rehearsal before a show.
+[docs/NOTES.md](docs/NOTES.md) says exactly what has been checked and what to check first.
 
-What the keys do is in [companion/HELP.md](companion/HELP.md).
+<!-- downloads:start -->
+<!-- downloads:end -->
+
+## Install
+
+It isn't in Companion's module store. Download the package above and, in Companion 5.1 or
+newer, use **Modules ▸ Import module package**. Then add an **EventMaster Ops** connection
+and give it the frame's address.
+
+It sits alongside the Bitfocus Event Master module rather than replacing it: use that one for
+cues, stills, MVR and frame settings.
+
+## Using it
+
+What each key, action, feedback and variable does is in [companion/HELP.md](companion/HELP.md),
+which Companion also shows as the connection's help.
+
+## Develop
 
 ```bash
 npm install
@@ -16,4 +34,12 @@ npm run mock      # a stand-in frame on 127.0.0.1:9999, for laying out keys with
 npm run package   # eventmaster-ops-<version>.tgz, to import into Companion
 ```
 
-Needs Companion 5.1 or newer. Not affiliated with Barco.
+Not affiliated with Barco.
+
+<!-- attributions:start -->
+This project is built on other people's work — see [ATTRIBUTIONS.md](ATTRIBUTIONS.md).
+<!-- attributions:end -->
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
