@@ -1,0 +1,38 @@
+{
+  "$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+  "type": "connection",
+  "id": "eventmaster-ops",
+  "name": "eventmaster-ops",
+  "shortname": "EventMaster Ops",
+  "description": "Operator keys for a Barco Event Master (E2, S3, EX): put a source straight on a layer, apply a user key, recall presets, and cut or transition one screen at a time, with preview and program tally on every key. Not affiliated with Barco.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": "",
+  "bugs": "",
+  "maintainers": [
+    {
+      "name": "Allan Sargeant",
+      "email": ""
+    }
+  ],
+  "runtime": {
+    "type": "node22",
+    "api": "nodejs-ipc",
+    "apiVersion": "0.0.0",
+    "entrypoint": "../src/main.js"
+  },
+  "legacyIds": [],
+  "manufacturer": "Barco",
+  "products": ["Event Master"],
+  "keywords": [
+    "barco",
+    "event master",
+    "eventmaster",
+    "e2",
+    "s3",
+    "video",
+    "switcher",
+    "presets",
+    "user keys"
+  ]
+}
