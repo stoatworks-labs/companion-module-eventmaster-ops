@@ -12,12 +12,12 @@ stand-in frame built from a real E2's replies. Try every key in rehearsal before
 
 ## Download
 
-**[v0.1.0](https://github.com/stoatworks-labs/companion-module-eventmaster-ops/releases/tag/v0.1.0)**
+**[v0.1.1](https://github.com/stoatworks-labs/companion-module-eventmaster-ops/releases/tag/v0.1.1)**
 
 This release contains:
 
 - [`companion-module-eventmaster-ops-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-eventmaster-ops/releases/latest/download/companion-module-eventmaster-ops-pkg.tgz) — npm package, 16 KB
-- [`eventmaster-ops-0.1.0.tgz`](https://github.com/stoatworks-labs/companion-module-eventmaster-ops/releases/download/v0.1.0/eventmaster-ops-0.1.0.tgz) — npm package, 16 KB
+- [`eventmaster-ops-0.1.1.tgz`](https://github.com/stoatworks-labs/companion-module-eventmaster-ops/releases/download/v0.1.1/eventmaster-ops-0.1.1.tgz) — npm package, 16 KB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/companion-module-eventmaster-ops/releases](https://github.com/stoatworks-labs/companion-module-eventmaster-ops/releases).
 
