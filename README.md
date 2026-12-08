@@ -4,7 +4,7 @@ A Bitfocus Companion module for Barco Event Master frames (E2, S3, EX), built ar
 show is cut: put a source straight on a layer, apply a user key, recall a preset, and cut or
 transition one screen at a time, with preview and program tally on every key.
 
-**Status: 0.1.0, not yet run against a real frame.** It was written and tested against a
+**Status: 0.1.1, not yet run against a real frame.** It was written and tested against a
 stand-in frame built from a real E2's replies. Try every key in rehearsal before a show.
 [docs/NOTES.md](docs/NOTES.md) says exactly what has been checked and what to check first.
 

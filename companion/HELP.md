@@ -7,7 +7,7 @@ and no other, see it go red.
 It sits alongside the Bitfocus Event Master module, not in place of it. Use that one for cues,
 stills, MVR and frame settings.
 
-> **Not yet run against a real frame.** Version 0.1.0 was written and tested against a
+> **Not yet run against a real frame.** The module was written and tested against a
 > stand-in frame built from a real E2's replies. Try every key in rehearsal before a show.
 
 ## Setting up

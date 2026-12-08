@@ -5,13 +5,21 @@ Be exact here. A show depends on it.
 ## Run
 
 - `npm test`: the readers, and the whole module against `test/mock-frame.mjs`, 23 checks.
-- `npm run package`: Companion's packager builds `eventmaster-ops-0.1.0.tgz`.
+- `npm run package`: Companion's packager builds `eventmaster-ops-0.1.1.tgz`.
+- **Loaded into Companion 5.1.2** (2026-12-08), the packaged build, in a separate instance with
+  its own config, pointed at `test/mock-frame.mjs`. The connection goes green, the settings
+  panel renders, all 73 presets appear with the mock's names, keys dragged to a page route
+  sources, transition one screen, recall presets and arm, and the tally, preset and arm
+  colours follow. The screenshots in `docs/screenshots/` are from that run. This proves the
+  module against Companion, not against a frame.
+- That run found that 0.1.0 listed itself as "Barco: Event Master", the same name as the
+  Bitfocus module. 0.1.1 lists as "Barco: EventMaster Ops".
 
 ## Not run
 
 - **Nothing has been sent to a real frame.** 0.1.0 was written on 2026-12-07 during a live
   show, with the frame off limits.
-- The module has not been loaded into Companion itself, only into the test's stand-in for it.
+- User keys and aux keys were placed but not pressed in the Companion run above.
 
 ## Where the knowledge comes from
 

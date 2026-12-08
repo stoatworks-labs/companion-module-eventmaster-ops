@@ -7,7 +7,7 @@ key go green in preview, transition that screen and no other, see it go red.
 The [README](../README.md) covers downloading it. This is how to set it up, what each key does,
 and what it means when one doesn't.
 
-> **Before you rely on this:** v0.1.0 has **not yet been run against a real frame**. It was
+> **Before you rely on this:** the module has **not yet been run against a real frame**. It was
 > written during a show with the frame off limits, and tested against a stand-in frame built
 > from a real E2's replies on firmware 9.2. Reading the frame is on solid ground. The commands
 > follow Barco's manual and haven't been confirmed, user keys least of all. Try every key in
@@ -41,7 +41,7 @@ You need **Companion 5.1 or newer**. Nothing needs switching on at the frame.
    [latest release](https://github.com/stoatworks-labs/companion-module-eventmaster-ops/releases/latest),
    don't unpack it, and in Companion open **Modules** and choose **Import module package**. It
    isn't in Companion's module store, so *Modules ▸ Manage* won't find it.
-2. **Add a connection.** Under **Connections**, add **EventMaster Ops** and give it the
+2. **Add a connection.** Under **Connections**, add **Barco: EventMaster Ops** and give it the
    frame's address, as Event Master Toolset shows it. The port is the frame's JSON-RPC port,
    9999, and rarely needs changing.
 3. **If the frame is in multi-operator mode**, choose under *Multi-operator mode* whether the
@@ -52,6 +52,8 @@ The connection goes green when the frame answers. From then on the module reads 
 twice a second, and again straight after every key press. It changes nothing on the frame
 until a key is pressed.
 
+![The connection's settings in Companion: frame address, port, how often to read the screens, and multi-operator mode](screenshots/connection.png)
+
 ---
 
 ## The ready-made keys
@@ -59,6 +61,10 @@ until a key is pressed.
 Open the connection's **Presets** tab. The keys there are built from what the frame has, so
 they already carry your screen, source, preset and user key names, and they follow a rename on
 the frame. Drag them onto a page.
+
+![Companion's Presets tab with the module's sections open beside a page built from them](screenshots/presets.png)
+
+*Taken against the stand-in frame the module is tested with, so the names are made up.*
 
 | Section | What you get |
 | --- | --- |
@@ -72,6 +78,11 @@ the frame. Drag them onto a page.
 
 A typical page is one row of source keys per screen, with that screen's TRANS and CUT at the
 end of the row.
+
+![A page of keys: two rows of sources with TRANS and CUT, then presets, a user key and arm keys](screenshots/page.png)
+
+Here PPT 1 is on program on Main with VT 1 waiting in preview, Breakout is armed, and the
+*PPT 1 Main* and *VT 1 Main* preset keys show the same thing from the preset side.
 
 Every ready-made key is an ordinary key once it's on a page. Open it to change the layer, to
 send to program instead of preview, or to add a second screen.
@@ -137,7 +148,7 @@ hand with the **Arm** keys.
 **Layer: Apply a user key** applies one of the frame's user keys to a layer, on each screen
 you choose. Like a source, it goes to the layer's preview side or its program side.
 
-This is the least certain part of v0.1.0: it has never been sent to a frame. Watch the screen
+This is the least certain part of the module: it has never been sent to a frame. Watch the screen
 the first time you press one.
 
 ---
