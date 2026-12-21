@@ -21,8 +21,8 @@
     "@companion-module/base": "~2.2.2"
   },
   "devDependencies": {
-    "@companion-module/tools": "^3.1.1",
-    "prettier": "^3.9.10"
+    "@companion-module/tools": "^3.2.2",
+    "prettier": "^3.10.3"
   },
   "overrides": {
     "minimatch": "^11.0.1"
